@@ -9,7 +9,7 @@ description = "Async Python client for Garmin Connect API"
 readme = "README.md"
 license = {text = "MIT"}
 authors = [
-    {name = "Ron Klinkien", email = "ron@cyberjunky.nl"}
+    {name = "cyberjunky", email = "ron@cyberjunky.nl"}
 ]
 keywords = ["garmin", "garmin-connect", "fitness", "async", "api", "health"]
 classifiers = [
